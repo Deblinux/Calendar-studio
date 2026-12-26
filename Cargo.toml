@@ -1,0 +1,28 @@
+[package]
+name = "calendar_maker"
+version = "0.1.0"
+edition = "2021"
+# nome visibile: Calendar Studio (package/binario invariati per compatibilità)
+description = "Calendar Studio"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["serde"] }
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp"] }
+imageproc = "0.25"
+ab_glyph = "0.2"
+printpdf = "0.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+eframe = { version = "0.27", default-features = false, features = ["glow", "default_fonts", "wayland"] }
+tiny-skia = "0.11"
+resvg = { version = "0.45", default-features = false }
+rfd = "0.14"
+
+[profile.release]
+strip = true
+lto = "thin"
+
+[dev-dependencies]
+tempfile = "3"

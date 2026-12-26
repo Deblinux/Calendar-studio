@@ -1,0 +1,58 @@
+[calendar]
+kind = "wall"
+year = 2026
+start_month = 12
+months = 1
+week_start = "monday"
+show_adjacent_months = true
+show_holiday_names = true
+
+[locale]
+primary = "it"
+
+[page]
+orientation = "portrait"
+dpi = 300
+width_mm = 210.0
+height_mm = 297.0
+margin_mm = 10.0
+
+[style]
+title_color = "#1F2937"
+banner_color = "#EAF1F8"
+banner_gradient_to = "#D5E5F5"
+text_color = "#111827"
+sunday_color = "#C0392B"
+saturday_color = "#1F6AA5"
+holiday_color = "#C0392B"
+grid_color = "#9CA3AF"
+font_path = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+
+[style.background]
+color = "#F7F7F2"
+
+[photo]
+fit = "cover"
+rotation_deg = 0.0
+opacity = 1.0
+brightness = 0.0
+contrast = 1.0
+saturation = 1.0
+
+[output]
+dir = "output"
+basename = "calendar"
+export_jpg = true
+export_pdf = true
+
+[[custom_holidays]]
+type = "fixed"
+month = 1
+day = 1
+name = "Capodanno"
+
+[[custom_holidays]]
+type = "fixed"
+month = 12
+day = 25
+name = "Natale"
