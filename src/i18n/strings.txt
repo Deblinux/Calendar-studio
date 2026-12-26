@@ -1,0 +1,421 @@
+app.draft_restored|Bozza ripristinata automaticamente|Draft restored automatically|Brouillon restauré automatiquement|Borrador restaurado automáticamente|Entwurf automatisch wiederhergestellt
+tab.main|Principale|Main|Principal|Principal|Allgemein
+tab.text|Testo|Text|Texte|Texto|Text
+tab.photo|Foto|Photo|Photo|Foto|Foto
+tab.background|Sfondi|Backgrounds|Fonds|Fondos|Hintergründe
+tab.layout|Layout e forme|Layout & shapes|Mise en page et formes|Diseño y formas|Layout & Formen
+print.all|Tutte|All|Toutes|Todas|Alle
+print.current|Corrente|Current|Actuelle|Actual|Aktuelle
+print.range|Range|Range|Plage|Intervalo|Bereich
+wizard.kind.spiral|Spirale/Parete|Spiral/Wall|Spirale/Mural|Espiral/Pared|Spirale/Wand
+wizard.kind.desk|Tavolo|Desk|Bureau|Mesa|Tisch
+wizard.kind.pocket|Tascabile|Pocket|Poche|Bolsillo|Taschenformat
+wizard.kind.mine|I miei template|My templates|Mes modèles|Mis plantillas|Meine Vorlagen
+wizard.desc.mine|I tuoi layout salvati|Your saved layouts|Vos mises en page enregistrées|Tus diseños guardados|Ihre gespeicherten Layouts
+wizard.desc.poster|Anno intero, grande impatto|Whole year, big impact|Année entière, grand effet|Año entero, gran impacto|Ganzes Jahr, große Wirkung
+wizard.desc.spiral|Mensile o annuale a parete|Monthly or yearly wall|Mural mensuel ou annuel|Mensual o anual de pared|Monats- oder Jahreswandkalender
+wizard.desc.desk|Foto fronte, griglia retro|Photo front, grid back|Photo au recto, grille au verso|Foto delante, rejilla detrás|Foto vorne, Raster hinten
+wizard.desc.organizer|Planner, ore e appunti|Planner, hours and notes|Agenda, heures et notes|Agenda, horas y notas|Planer, Stunden und Notizen
+wizard.desc.pocket|Card e trimestri tascabili|Pocket cards and quarters|Cartes et trimestres de poche|Tarjetas y trimestres de bolsillo|Karten und Quartale
+wizard.desc.canvas|Blocchi liberi drag&drop|Free drag&drop blocks|Blocs libres glisser-déposer|Bloques libres arrastrar y soltar|Freie Drag&Drop-Blöcke
+orient.all|Tutti|All|Tous|Todos|Alle
+orient.portrait|Verticale|Portrait|Portrait|Vertical|Hochformat
+orient.landscape|Orizzontale|Landscape|Paysage|Horizontal|Querformat
+status.ready|Pronto|Ready|Prêt|Listo|Bereit
+status.preview|Anteprima {}/{} · {}×{} px @{} DPI|Preview {}/{} · {}×{} px @{} DPI|Aperçu {}/{} · {}×{} px @{} DPI|Vista previa {}/{} · {}×{} px @{} DPI|Vorschau {}/{} · {}×{} px @{} DPI
+status.preview_error|Errore anteprima|Preview error|Erreur d’aperçu|Error de vista previa|Vorschaufehler
+status.restored|Ripristinato: {}|Restored: {}|Restauré : {}|Restaurado: {}|Wiederhergestellt: {}
+canvas.annual_on|Canvas annuale: 12 mesi su 1 pagina (foto conservate)|Yearly canvas: 12 months on 1 page (photos kept)|Canvas annuel : 12 mois sur 1 page (photos conservées)|Lienzo anual: 12 meses en 1 página (fotos conservadas)|Jahres-Canvas: 12 Monate auf 1 Seite (Fotos bleiben)
+canvas.monthly_back|Canvas mensile ripristinato|Monthly canvas restored|Canvas mensuel restauré|Lienzo mensual restaurado|Monats-Canvas wiederhergestellt
+export.jpg_folder|Cartella di destinazione JPG|JPG output folder|Dossier de destination JPG|Carpeta de destino JPG|Zielordner für JPG
+export.jpg_cancel|Export JPG annullato|JPG export cancelled|Export JPG annulé|Exportación JPG cancelada|JPG-Export abgebrochen
+export.jpg_done|{} JPG 300 DPI esportati · {}|{} JPG 300 DPI exported · {}|{} JPG 300 DPI exportés · {}|{} JPG 300 DPI exportados · {}|{} JPG (300 DPI) exportiert · {}
+export.jpg_error|Errore export JPG|JPG export error|Erreur d’export JPG|Error al exportar JPG|Fehler beim JPG-Export
+export.save_pdf|Salva PDF|Save PDF|Enregistrer le PDF|Guardar PDF|PDF speichern
+export.pdf_cancel|Export PDF annullato|PDF export cancelled|Export PDF annulé|Exportación PDF cancelada|PDF-Export abgebrochen
+export.pdf_done|PDF {} pagine · {}|PDF {} pages · {}|PDF {} pages · {}|PDF {} páginas · {}|PDF {} Seiten · {}
+export.pdf_error|Errore export PDF|PDF export error|Erreur d’export PDF|Error al exportar PDF|Fehler beim PDF-Export
+print.creating|creazione {}|creating {}|création de {}|creando {}|erstelle {}
+print.rendering|rendering pagine|rendering pages|rendu des pages|renderizando páginas|Seiten werden gerendert
+print.bad_range|Range di pagine non valido: '{}' (1..={})|Invalid page range: '{}' (1..={})|Plage de pages non valide : '{}' (1..={})|Intervalo de páginas no válido: '{}' (1..={})|Ungültiger Seitenbereich: '{}' (1..={})
+print.temp_export|export PDF temporaneo|temporary PDF export|export PDF temporaire|exportación PDF temporal|temporärer PDF-Export
+print.temp_invalid|PDF temporaneo non valido: {}|Invalid temporary PDF: {}|PDF temporaire non valide : {}|PDF temporal no válido: {}|Ungültige temporäre PDF: {}
+print.error|Stampa: {}|Print: {}|Impression : {}|Impresión: {}|Drucken: {}
+print.busy|Stampa già in corso|Printing already in progress|Impression déjà en cours|Ya se está imprimiendo|Es wird bereits gedruckt
+print.running|Stampa in corso…|Printing…|Impression en cours…|Imprimiendo…|Wird gedruckt…
+print.interrupted|Stampa interrotta|Printing interrupted|Impression interrompue|Impresión interrumpida|Druck unterbrochen
+status.template_applied|Template applicato: {}|Template applied: {}|Modèle appliqué : {}|Plantilla aplicada: {}|Vorlage angewendet: {}
+wizard.title|Nuovo guidato|Guided new|Assistant de création|Asistente nuevo|Assistent
+wizard.step.type|1. Tipo|1. Type|1. Type|1. Tipo|1. Typ
+wizard.step.design|2. Design|2. Design|2. Design|2. Diseño|2. Design
+wizard.step.template|3. Template|3. Template|3. Modèle|3. Plantilla|3. Vorlage
+wizard.ask_kind|Che calendario vuoi creare?|What calendar do you want to create?|Quel calendrier voulez-vous créer ?|¿Qué calendario quieres crear?|Welchen Kalender möchten Sie erstellen?
+wizard.ask_design|Come disporre foto e griglia?|How to arrange photo and grid?|Comment disposer photo et grille ?|¿Cómo colocar foto y rejilla?|Wie sollen Foto und Raster angeordnet werden?
+wizard.orientation|Orientamento:|Orientation:|Orientation :|Orientación:|Ausrichtung:
+wizard.count|{} template · {}|{} templates · {}|{} modèles · {}|{} plantillas · {}|{} Vorlagen · {}
+wizard.none|Nessun template con questo orientamento.|No template with this orientation.|Aucun modèle avec cette orientation.|Ninguna plantilla con esta orientación.|Keine Vorlage mit dieser Ausrichtung.
+common.back|⏴ Indietro|⏴ Back|⏴ Retour|⏴ Atrás|⏴ Zurück
+common.next|Avanti ⏵|Next ⏵|Suivant ⏵|Siguiente ⏵|Weiter ⏵
+common.close|Chiudi|Close|Fermer|Cerrar|Schließen
+common.cancel|Annulla|Cancel|Annuler|Cancelar|Abbrechen
+common.images|Immagini|Images|Images|Imágenes|Bilder
+status.new_doc|Nuovo documento creato|New document created|Nouveau document créé|Documento nuevo creado|Neues Dokument erstellt
+project.save_title|Salva progetto calendario|Save calendar project|Enregistrer le projet|Guardar proyecto de calendario|Kalenderprojekt speichern
+project.filter|Progetti calendario|Calendar projects|Projets de calendrier|Proyectos de calendario|Kalenderprojekte
+project.save_cancel|Salvataggio annullato|Save cancelled|Enregistrement annulé|Guardado cancelado|Speichern abgebrochen
+project.saved|Progetto salvato: {}{}|Project saved: {}{}|Projet enregistré : {}{}|Proyecto guardado: {}{}|Projekt gespeichert: {}{}
+project.not_embedded| · {} foto non incorporate| · {} photos not embedded| · {} photos non intégrées| · {} fotos no incrustadas| · {} Fotos nicht eingebettet
+project.save_error|Errore salvataggio: {}|Save error: {}|Erreur d’enregistrement : {}|Error al guardar: {}|Fehler beim Speichern: {}
+project.open_title|Apri progetto calendario|Open calendar project|Ouvrir un projet|Abrir proyecto de calendario|Kalenderprojekt öffnen
+project.opened|Progetto aperto: {}|Project opened: {}|Projet ouvert : {}|Proyecto abierto: {}|Projekt geöffnet: {}
+project.open_error|Errore apertura: {}|Open error: {}|Erreur d’ouverture : {}|Error al abrir: {}|Fehler beim Öffnen: {}
+draft.opened|Ultima bozza aperta|Last draft opened|Dernier brouillon ouvert|Último borrador abierto|Letzter Entwurf geöffnet
+draft.empty|Bozza vuota|Empty draft|Brouillon vide|Borrador vacío|Leerer Entwurf
+draft.none|Nessuna bozza salvata|No saved draft|Aucun brouillon enregistré|No hay borrador guardado|Kein gespeicherter Entwurf
+draft.error|Errore autosalvataggio bozza: {}|Draft autosave error: {}|Erreur d’enregistrement du brouillon : {}|Error al autoguardar el borrador: {}|Fehler beim Speichern des Entwurfs: {}
+tpl.import_title|Importa template|Import template|Importer un modèle|Importar plantilla|Vorlage importieren
+tpl.imported|Template importato|Template imported|Modèle importé|Plantilla importada|Vorlage importiert
+canvas.active|Custom Canvas attivo (blocchi liberi)|Custom Canvas active (free blocks)|Custom Canvas actif (blocs libres)|Custom Canvas activo (bloques libres)|Custom Canvas aktiv (freie Blöcke)
+menu.file|File|File|Fichier|Archivo|Datei
+menu.file.wizard|📐 Nuovo guidato...|📐 Guided new...|📐 Assistant...|📐 Asistente nuevo...|📐 Assistent...
+menu.file.new|🆕 Nuovo|🆕 New|🆕 Nouveau|🆕 Nuevo|🆕 Neu
+menu.file.open|📂 Apri|📂 Open|📂 Ouvrir|📂 Abrir|📂 Öffnen
+menu.file.save|💾 Salva|💾 Save|💾 Enregistrer|💾 Guardar|💾 Speichern
+menu.file.save_as|Salva con nome|Save as|Enregistrer sous|Guardar como|Speichern unter
+menu.file.draft|🕘 Ultima bozza|🕘 Last draft|🕘 Dernier brouillon|🕘 Último borrador|🕘 Letzter Entwurf
+menu.file.save_tpl|💾 Salva come template...|💾 Save as template...|💾 Enregistrer comme modèle...|💾 Guardar como plantilla...|💾 Als Vorlage speichern...
+menu.file.my_tpl|📚 I miei template...|📚 My templates...|📚 Mes modèles...|📚 Mis plantillas...|📚 Meine Vorlagen...
+menu.file.import_tpl|📥 Importa template...|📥 Import template...|📥 Importer un modèle...|📥 Importar plantilla...|📥 Vorlage importieren...
+menu.file.paths|Percorsi|Paths|Chemins|Rutas|Pfade
+menu.file.quit|Esci|Quit|Quitter|Salir|Beenden
+menu.edit|Modifica|Edit|Édition|Editar|Bearbeiten
+menu.edit.template|📐 Template|📐 Template|📐 Modèle|📐 Plantilla|📐 Vorlage
+menu.edit.photo|🖼 Foto|🖼 Photo|🖼 Photo|🖼 Foto|🖼 Foto
+menu.edit.text|✏ Testo|✏ Text|✏ Texte|✏ Texto|✏ Text
+menu.edit.holidays|🎊 Feste|🎊 Holidays|🎊 Fêtes|🎊 Festivos|🎊 Feiertage
+menu.edit.new_canvas|➕ Nuovo Custom Canvas|➕ New Custom Canvas|➕ Nouveau Custom Canvas|➕ Nuevo Custom Canvas|➕ Neuer Custom Canvas
+menu.export|Esporta|Export|Exporter|Exportar|Exportieren
+menu.print|📠 Stampa... (Ctrl+P)|📠 Print... (Ctrl+P)|📠 Imprimer... (Ctrl+P)|📠 Imprimir... (Ctrl+P)|📠 Drucken... (Strg+P)
+menu.view|Vista|View|Affichage|Ver|Ansicht
+menu.view.dark|🌙 Modalità scura|🌙 Dark mode|🌙 Mode sombre|🌙 Modo oscuro|🌙 Dunkelmodus
+menu.view.theme_error|Tema non salvato: {}|Theme not saved: {}|Thème non enregistré : {}|Tema no guardado: {}|Design nicht gespeichert: {}
+menu.view.restore|Ripristina bozza all'avvio|Restore draft at startup|Restaurer le brouillon au démarrage|Restaurar borrador al iniciar|Entwurf beim Start wiederherstellen
+menu.about|About|About|À propos|Acerca de|Über
+menu.shortcuts|Scorciatoie|Shortcuts|Raccourcis|Atajos|Tastenkürzel
+status.error_badge|⚠ errore|⚠ error|⚠ erreur|⚠ error|⚠ Fehler
+nav.page_of|Pagina {}/{}|Page {}/{}|Page {}/{}|Página {}/{}|Seite {}/{}
+nav.zoom_out|Riduci zoom|Zoom out|Zoom arrière|Alejar|Verkleinern
+nav.zoom_in|Aumenta zoom|Zoom in|Zoom avant|Acercar|Vergrößern
+nav.fit|Adatta|Fit|Ajuster|Ajustar|Einpassen
+nav.hint|Rotella: zoom · trascina: pan · click foto: assegna immagine|Wheel: zoom · drag: pan · click photo: assign image|Molette : zoom · glisser : déplacer · clic photo : choisir une image|Rueda: zoom · arrastrar: mover · clic en foto: asignar imagen|Mausrad: Zoom · Ziehen: Verschieben · Klick auf Foto: Bild wählen
+side.change_tpl|📐 Cambia template|📐 Change template|📐 Changer de modèle|📐 Cambiar plantilla|📐 Vorlage wechseln
+side.change_tpl.tip|Apri la galleria dei template|Open the template gallery|Ouvrir la galerie de modèles|Abrir la galería de plantillas|Vorlagengalerie öffnen
+side.my_tpl|📚 I miei template|📚 My templates|📚 Mes modèles|📚 Mis plantillas|📚 Meine Vorlagen
+side.my_tpl.tip|I tuoi layout salvati: applica, rinomina, importa|Your saved layouts: apply, rename, import|Vos mises en page : appliquer, renommer, importer|Tus diseños: aplicar, renombrar, importar|Ihre Layouts: anwenden, umbenennen, importieren
+side.pages|Pagine|Pages|Pages|Páginas|Seiten
+side.page|Pagina {}|Page {}|Page {}|Página {}|Seite {}
+main.back_to|↩ Torna a {}|↩ Back to {}|↩ Revenir à {}|↩ Volver a {}|↩ Zurück zu {}
+main.to_monthly|Annuale ⏵ Mensile|Yearly ⏵ Monthly|Annuel ⏵ Mensuel|Anual ⏵ Mensual|Jährlich ⏵ Monatlich
+main.to_annual|Mensile ⏵ Annuale|Monthly ⏵ Yearly|Mensuel ⏵ Annuel|Mensual ⏵ Anual|Monatlich ⏵ Jährlich
+main.style|Stile calendario|Calendar style|Style du calendrier|Estilo del calendario|Kalenderstil
+main.style_hint|Dopo il preset puoi ritoccare i colori nei tab Testo e Sfondi.|After the preset you can adjust colors in the Text and Backgrounds tabs.|Après le préréglage, ajustez les couleurs dans Texte et Fonds.|Tras el ajuste puedes retocar los colores en Texto y Fondos.|Danach können Sie Farben unter Text und Hintergründe anpassen.
+main.bold_titles|Titoli in grassetto|Bold titles|Titres en gras|Títulos en negrita|Fette Titel
+main.title_preset|Preset titolo|Title preset|Style du titre|Estilo de título|Titelvorgabe
+main.title_color|Colore preset titolo|Title preset color|Couleur du style de titre|Color del estilo de título|Farbe der Titelvorgabe
+main.shadows|Ombre morbide|Soft shadows|Ombres douces|Sombras suaves|Weiche Schatten
+main.full_photo|Foto a tutta pagina (mensile)|Full-page photo (monthly)|Photo pleine page (mensuel)|Foto a página completa (mensual)|Ganzseitiges Foto (monatlich)
+main.corners|Angoli (mm)|Corners (mm)|Coins (mm)|Esquinas (mm)|Ecken (mm)
+main.photo_frame|Cornice foto (mm)|Photo frame (mm)|Cadre photo (mm)|Marco de foto (mm)|Fotorahmen (mm)
+main.year_months|Anno e mesi|Year and months|Année et mois|Año y meses|Jahr und Monate
+main.year|Anno|Year|Année|Año|Jahr
+main.start_month|Mese iniziale|Start month|Mois de départ|Mes inicial|Startmonat
+main.n_months|N. mesi|No. of months|Nombre de mois|N.º de meses|Anzahl Monate
+main.annual_pos|Mesi annuale|Yearly months layout|Disposition annuelle|Meses del anual|Jahresanordnung
+main.pos_saved|Posizione salvata: si applica in modalità annuale|Position saved: applies in yearly mode|Position enregistrée : appliquée en mode annuel|Posición guardada: se aplica en modo anual|Position gespeichert: gilt im Jahresmodus
+main.lang_week|Lingua e settimana|Calendar language and week|Langue du calendrier et semaine|Idioma del calendario y semana|Kalendersprache und Woche
+main.cal_lang|Lingua|Language|Langue|Idioma|Sprache
+main.second_lang|2ª lingua|2nd language|2e langue|2.º idioma|2. Sprache
+main.first_day|1° giorno|1st day|1er jour|1.er día|1. Tag
+main.holidays|Feste|Holidays|Fêtes|Festivos|Feiertage
+main.hl_weekend|Evidenzia sabato/domenica|Highlight Saturday/Sunday|Mettre en évidence samedi/dimanche|Resaltar sábado/domingo|Samstag/Sonntag hervorheben
+main.hl_holidays|Evidenzia festività|Highlight holidays|Mettre en évidence les fêtes|Resaltar festivos|Feiertage hervorheben
+main.holiday_names|Mostra nomi festività|Show holiday names|Afficher le nom des fêtes|Mostrar nombres de festivos|Feiertagsnamen anzeigen
+main.holiday_format|Una per riga: MM-GG Nome oppure E+N Nome|One per line: MM-DD Name or E+N Name|Une par ligne : MM-JJ Nom ou E+N Nom|Una por línea: MM-DD Nombre o E+N Nombre|Eine pro Zeile: MM-TT Name oder E+N Name
+text.add_box|+ Casella di testo|+ Text box|+ Zone de texte|+ Cuadro de texto|+ Textfeld
+text.add_box.tip|Inserisce un testo libero (passa a Custom Canvas se serve)|Adds free text (switches to Custom Canvas if needed)|Ajoute un texte libre (passe en Custom Canvas si besoin)|Añade texto libre (cambia a Custom Canvas si hace falta)|Fügt freien Text ein (wechselt bei Bedarf zu Custom Canvas)
+text.blocks|Blocchi di testo|Text blocks|Blocs de texte|Bloques de texto|Textblöcke
+text.colors|Colori testo|Text colors|Couleurs du texte|Colores del texto|Textfarben
+color.title|Titolo|Title|Titre|Título|Titel
+color.weekdays|Intestazione giorni|Day headers|En-têtes des jours|Cabecera de días|Wochentagszeile
+color.numbers|Numeri giorni|Day numbers|Numéros des jours|Números de día|Tageszahlen
+color.saturday|Sabato|Saturday|Samedi|Sábado|Samstag
+color.sunday|Domenica|Sunday|Dimanche|Domingo|Sonntag
+color.holiday|Festività|Holiday|Jour férié|Festivo|Feiertag
+color.grid|Griglia|Grid|Grille|Rejilla|Raster
+color.badge|Badge mese|Month badge|Badge du mois|Etiqueta del mes|Monatsschild
+color.badge2|Badge mese ⏵|Month badge ⏵|Badge du mois ⏵|Etiqueta del mes ⏵|Monatsschild ⏵
+color.badge_text|Testo badge|Badge text|Texte du badge|Texto de etiqueta|Schildtext
+color.day_bg|Fondo giorni|Day background|Fond des jours|Fondo de días|Tageshintergrund
+text.badge_gradient|Badge mese: gradiente|Month badge: gradient|Badge du mois : dégradé|Etiqueta del mes: degradado|Monatsschild: Verlauf
+text.mini_months|Mostra mini-mesi laterali|Show side mini months|Afficher les mini-mois latéraux|Mostrar minimeses laterales|Seitliche Minimonate anzeigen
+err.print|Stampa: {e:#}|Print: {}|Impression : {}|Impresión: {}|Drucken: {}
+err.print_log|[stampa] {msg}|[print] {}|[impression] {}|[impresión] {}|[Druck] {}
+err.save|Errore salvataggio: {e:#}|Save error: {}|Erreur d’enregistrement : {}|Error al guardar: {}|Fehler beim Speichern: {}
+err.open|Errore apertura: {e:#}|Open error: {}|Erreur d’ouverture : {}|Error al abrir: {}|Fehler beim Öffnen: {}
+err.draft|Errore autosalvataggio bozza: {e:#}|Draft autosave error: {}|Erreur d’enregistrement du brouillon : {}|Error al autoguardar el borrador: {}|Fehler beim Speichern des Entwurfs: {}
+err.theme|Tema non salvato: {e:#}|Theme not saved: {}|Thème non enregistré : {}|Tema no guardado: {}|Design nicht gespeichert: {}
+photo.style|Cornice, opacità, rotazione|Frame, opacity, rotation|Cadre, opacité, rotation|Marco, opacidad, rotación|Rahmen, Deckkraft, Drehung
+photo.page|Foto pagina|Page photo|Photo de la page|Foto de la página|Seitenfoto
+photo.browse|Sfoglia…|Browse…|Parcourir…|Examinar…|Durchsuchen…
+photo.remove|Rimuovi foto|Remove photo|Retirer la photo|Quitar foto|Foto entfernen
+photo.click_slot|Click sullo slot nel canvas per assegnare la foto del mese.|Click the slot on the canvas to assign the month’s photo.|Cliquez sur l’emplacement pour choisir la photo du mois.|Haz clic en el hueco para asignar la foto del mes.|Klicken Sie auf den Platz, um das Monatsfoto zu wählen.
+photo.logo_hint|Logo: solo template con logo/fascia promo|Logo: only templates with logo/promo band|Logo : modèles avec logo/bandeau promo|Logo: solo plantillas con logo/banda promo|Logo: nur Vorlagen mit Logo/Werbestreifen
+common.remove|Rimuovi|Remove|Retirer|Quitar|Entfernen
+photo.date_cells|Celle data|Date cells|Cases datées|Celdas de fecha|Datumsfelder
+photo.date_hint|MensileCelleFoto / TavoloColonne / Fratino · AAAA-MM-DD|MensileCelleFoto / TavoloColonne / Fratino · YYYY-MM-DD|MensileCelleFoto / TavoloColonne / Fratino · AAAA-MM-JJ|MensileCelleFoto / TavoloColonne / Fratino · AAAA-MM-DD|MensileCelleFoto / TavoloColonne / Fratino · JJJJ-MM-TT
+photo.cell_add|Aggiungi / aggiorna cella|Add / update cell|Ajouter / mettre à jour la case|Añadir / actualizar celda|Feld hinzufügen / ändern
+photo.bad_date|Data non valida: {e}|Invalid date: {}|Date non valide : {}|Fecha no válida: {}|Ungültiges Datum: {}
+photo.cell_remove|Rimuovi cella|Remove cell|Retirer la case|Quitar celda|Feld entfernen
+photo.slot_pos|Posizione slot|Slot position|Position de l’emplacement|Posición del hueco|Platzposition
+mod.title|Moduli · pagina {}|Modules · page {}|Modules · page {}|Módulos · página {}|Module · Seite {}
+mod.hint|Default template; attiva l'override per modificare solo questa pagina.|Template default; enable override to change this page only.|Défaut du modèle ; activez la dérogation pour cette page seule.|Predeterminado; activa la anulación para cambiar solo esta página.|Vorlagenstandard; Überschreiben nur für diese Seite aktivieren.
+mod.override|Override per questa pagina|Override for this page|Dérogation pour cette page|Anular en esta página|Für diese Seite überschreiben
+mod.saints|Onomastici / festività|Name days / holidays|Fêtes et saints|Santos / festivos|Namenstage / Feiertage
+mod.moon|Luna / sole|Moon / sun|Lune / soleil|Luna / sol|Mond / Sonne
+mod.mini|Mini-mesi|Mini months|Mini-mois|Minimeses|Minimonate
+mod.weeks|Numeri settimana|Week numbers|Numéros de semaine|Números de semana|Kalenderwochen
+mod.promo|Fascia promo|Promo band|Bandeau promo|Banda promocional|Werbestreifen
+mod.notes|Box note|Notes box|Zone de notes|Cuadro de notas|Notizfeld
+mod.almanac|Blocchi almanacco|Almanac blocks|Blocs almanach|Bloques de almanaque|Almanachfelder
+mod.reset|Reimposta da template|Reset from template|Réinitialiser d’après le modèle|Restablecer desde plantilla|Aus Vorlage zurücksetzen
+opts.title|Opzioni template|Template options|Options du modèle|Opciones de plantilla|Vorlagenoptionen
+opts.promo|Testo promo|Promo text|Texte promo|Texto promocional|Werbetext
+opts.sign|Almanacco: segno|Almanac: sign|Almanach : signe|Almanaque: signo|Almanach: Sternzeichen
+opts.text|Almanacco: testo|Almanac: text|Almanach : texte|Almanaque: texto|Almanach: Text
+opts.notes|Almanacco: note|Almanac: notes|Almanach : notes|Almanaque: notas|Almanach: Notizen
+opts.garden|Almanacco: orto|Almanac: garden|Almanach : jardin|Almanaque: huerto|Almanach: Garten
+layout.canvas_hint|Template: Custom canvas (drag&drop). Trascina blocchi nel canvas; maniglie agli angoli = resize.|Template: Custom canvas (drag&drop). Drag blocks on the canvas; corner handles resize.|Modèle : Custom canvas. Glissez les blocs ; les poignées d’angle redimensionnent.|Plantilla: Custom canvas. Arrastra los bloques; las esquinas cambian el tamaño.|Vorlage: Custom Canvas. Blöcke ziehen; Eckgriffe ändern die Größe.
+layout.snap|Snap griglia|Snap to grid|Aimanter à la grille|Ajustar a rejilla|Am Raster ausrichten
+layout.shapes|Forme|Shapes|Formes|Formas|Formen
+layout.rect|Rettangolo|Rectangle|Rectangle|Rectángulo|Rechteck
+layout.pill|Pillola|Pill|Pilule|Píldora|Pille
+layout.line|Linea|Line|Ligne|Línea|Linie
+layout.blocks|Blocchi|Blocks|Blocs|Bloques|Blöcke
+layout.add_text.tip|Inserisce un testo libero già selezionato|Adds a free text, already selected|Ajoute un texte libre déjà sélectionné|Añade un texto libre ya seleccionado|Fügt ausgewählten freien Text ein
+layout.add_block|+ Blocco|+ Block|+ Bloc|+ Bloque|+ Block
+menu.edit.copy|Copia|Copy|Copier|Copiar|Kopieren
+menu.edit.paste|Incolla|Paste|Coller|Pegar|Einfügen
+menu.edit.duplicate|Duplica|Duplicate|Dupliquer|Duplicar|Duplizieren
+layout.keep_month|Mantieni stesso mese|Keep same month|Garder le même mois|Mantener el mismo mes|Gleichen Monat behalten
+layout.keys|Scorciatoie: Ctrl+C copia, Ctrl+V incolla, Ctrl+D duplica|Shortcuts: Ctrl+C copy, Ctrl+V paste, Ctrl+D duplicate|Raccourcis : Ctrl+C copier, Ctrl+V coller, Ctrl+D dupliquer|Atajos: Ctrl+C copiar, Ctrl+V pegar, Ctrl+D duplicar|Kürzel: Strg+C kopieren, Strg+V einfügen, Strg+D duplizieren
+block.dup.tip|Duplica blocco|Duplicate block|Dupliquer le bloc|Duplicar bloque|Block duplizieren
+block.del.tip|Elimina blocco|Delete block|Supprimer le bloc|Eliminar bloque|Block löschen
+block.props|Proprietà|Properties|Propriétés|Propiedades|Eigenschaften
+block.forward_z|Porta avanti (z+1)|Bring forward (z+1)|Avancer (z+1)|Traer adelante (z+1)|Nach vorne (z+1)
+block.back_z|Porta indietro (z−1)|Send backward (z−1)|Reculer (z−1)|Enviar atrás (z−1)|Nach hinten (z−1)
+block.month|Mese|Month|Mois|Mes|Monat
+block.inherit|Auto/Eredita|Auto/Inherit|Auto/Hérité|Auto/Heredar|Auto/Erben
+block.offset_hint|Offset: con mese Auto, +1 = mese successivo|Offset: with Auto month, +1 = next month|Décalage : mois Auto, +1 = mois suivant|Desfase: con mes Auto, +1 = mes siguiente|Versatz: bei Auto-Monat +1 = Folgemonat
+block.font_mm|font mm|font mm|police mm|fuente mm|Schrift mm
+block.label|testo/label|text/label|texte/étiquette|texto/etiqueta|Text/Label
+block.day_start|Giorno inizio|Start day|Jour de début|Día inicial|Starttag
+block.month_days|Il mese ha {dim} giorni.|The month has {} days.|Le mois compte {} jours.|El mes tiene {} días.|Der Monat hat {} Tage.
+block.split_month|Dividi mese (1-15 / 16-fine)|Split month (1-15 / 16-end)|Diviser le mois (1-15 / 16-fin)|Dividir mes (1-15 / 16-fin)|Monat teilen (1-15 / 16-Ende)
+block.fill|fill #RRGGBBAA|fill #RRGGBBAA|fond #RRGGBBAA|relleno #RRGGBBAA|Füllung #RRGGBBAA
+preset.json|Preset JSON|JSON preset|Préréglage JSON|Ajuste JSON|JSON-Vorgabe
+preset.save|Salva preset|Save preset|Enregistrer le préréglage|Guardar ajuste|Vorgabe speichern
+preset.saved|Preset salvato: {path}|Preset saved: {}|Préréglage enregistré : {}|Ajuste guardado: {}|Vorgabe gespeichert: {}
+preset.load|Carica preset|Load preset|Charger un préréglage|Cargar ajuste|Vorgabe laden
+preset.loaded|Preset caricato: {p}|Preset loaded: {}|Préréglage chargé : {}|Ajuste cargado: {}|Vorgabe geladen: {}
+bg.title|Sfondo|Background|Fond|Fondo|Hintergrund
+bg.color|Colore|Color|Couleur|Color|Farbe
+bg.gradient|Gradiente|Gradient|Dégradé|Degradado|Verlauf
+bg.from|Da|From|De|Desde|Von
+bg.photo|Foto…|Photo…|Photo…|Foto…|Foto…
+bg.opacity|Opacità|Opacity|Opacité|Opacidad|Deckkraft
+bg.veil|Velatura|Veil|Voile|Velo|Schleier
+bg.panel|Pannello mesi|Month panel|Panneau des mois|Panel de meses|Monatsfeld
+bg.panel_alpha|Pannello semitrasparente|Semi-transparent panel|Panneau semi-transparent|Panel semitransparente|Halbtransparentes Feld
+page.format|Formato pagina|Page format|Format de page|Formato de página|Seitenformat
+page.dpi|DPI export|Export DPI|DPI d’export|DPI de exportación|Export-DPI
+page.width|Larghezza mm|Width mm|Largeur mm|Ancho mm|Breite mm
+page.height|Altezza mm|Height mm|Hauteur mm|Alto mm|Höhe mm
+page.type|Tipo|Type|Type|Tipo|Typ
+canvas.click_photo|Click per assegnare foto|Click to assign photo|Cliquez pour choisir une photo|Clic para asignar foto|Klicken, um Foto zu wählen
+canvas.no_preview|Nessuna anteprima|No preview|Aucun aperçu|Sin vista previa|Keine Vorschau
+about.version|Versione: {}|Version: {}|Version : {}|Versión: {}|Version: {}
+about.export|Export: JPG 300 DPI + PDF|Export: JPG 300 DPI + PDF|Export : JPG 300 DPI + PDF|Exportación: JPG 300 DPI + PDF|Export: JPG 300 DPI + PDF
+about.target|Target: calendario foto stampabile (anteprima 96 DPI, export 300 DPI).|Target: printable photo calendar (96 DPI preview, 300 DPI export).|Objectif : calendrier photo imprimable (aperçu 96 DPI, export 300 DPI).|Objetivo: calendario de fotos imprimible (vista 96 DPI, exportación 300 DPI).|Ziel: druckbarer Fotokalender (Vorschau 96 DPI, Export 300 DPI).
+keys.save|Ctrl+S · Salva progetto|Ctrl+S · Save project|Ctrl+S · Enregistrer|Ctrl+S · Guardar proyecto|Strg+S · Projekt speichern
+keys.save_as|Ctrl+Shift+S · Salva con nome|Ctrl+Shift+S · Save as|Ctrl+Maj+S · Enregistrer sous|Ctrl+Mayús+S · Guardar como|Strg+Umschalt+S · Speichern unter
+keys.open|Ctrl+O · Apri progetto|Ctrl+O · Open project|Ctrl+O · Ouvrir un projet|Ctrl+O · Abrir proyecto|Strg+O · Projekt öffnen
+keys.print|Ctrl+P · Stampa|Ctrl+P · Print|Ctrl+P · Imprimer|Ctrl+P · Imprimir|Strg+P · Drucken
+keys.blocks|Ctrl+C / Ctrl+V / Ctrl+D · Copia / Incolla / Duplica blocco (CustomCanvas)|Ctrl+C / Ctrl+V / Ctrl+D · Copy / Paste / Duplicate block (CustomCanvas)|Ctrl+C / Ctrl+V / Ctrl+D · Copier / Coller / Dupliquer un bloc (CustomCanvas)|Ctrl+C / Ctrl+V / Ctrl+D · Copiar / Pegar / Duplicar bloque (CustomCanvas)|Strg+C / Strg+V / Strg+D · Block kopieren / einfügen / duplizieren (CustomCanvas)
+keys.mouse|Rotella · Zoom canvas · Trascina · Pan · Click foto · Assegna immagine|Wheel · Zoom · Drag · Pan · Click photo · Assign image|Molette · Zoom · Glisser · Déplacer · Clic photo · Choisir une image|Rueda · Zoom · Arrastrar · Mover · Clic en foto · Asignar imagen|Mausrad · Zoom · Ziehen · Verschieben · Klick auf Foto · Bild wählen
+tpl.save_title|Salva come template|Save as template|Enregistrer comme modèle|Guardar como plantilla|Als Vorlage speichern
+tpl.name_label|Nome template|Template name|Nom du modèle|Nombre de plantilla|Vorlagenname
+tpl.saved|Template salvato: {}|Template saved: {}|Modèle enregistré : {}|Plantilla guardada: {}|Vorlage gespeichert: {}
+print.title|📠 Stampa|📠 Print|📠 Imprimer|📠 Imprimir|📠 Drucken
+print.printer|Stampante|Printer|Imprimante|Impresora|Drucker
+print.no_printer|(nessuna)|(none)|(aucune)|(ninguna)|(keiner)
+print.refresh|Aggiorna stampanti|Refresh printers|Actualiser les imprimantes|Actualizar impresoras|Drucker aktualisieren
+print.copies|Copie|Copies|Copies|Copias|Kopien
+print.range_hint|es. 1-3,5,8-|e.g. 1-3,5,8-|ex. 1-3,5,8-|p. ej. 1-3,5,8-|z. B. 1-3,5,8-
+print.duplex|Fronte/retro|Double-sided|Recto verso|Doble cara|Beidseitig
+print.preview|📄 Apri anteprima PDF|📄 Open PDF preview|📄 Ouvrir l’aperçu PDF|📄 Abrir vista previa PDF|📄 PDF-Vorschau öffnen
+mine.blocks_count| · {} blocchi| · {} blocks| · {} blocs| · {} bloques| · {} Blöcke
+mine.modified|\nModificato il {}|\nModified {}|\nModifié le {}|\nModificado el {}|\nGeändert am {}
+design.same|Stessa pagina|Same page|Même page|Misma página|Gleiche Seite
+design.same.desc|Foto e griglia insieme|Photo and grid together|Photo et grille ensemble|Foto y rejilla juntas|Foto und Raster zusammen
+design.separate|Pagine separate|Separate pages|Pages séparées|Páginas separadas|Getrennte Seiten
+design.separate.desc|Foto sul fronte, griglia sul retro|Photo on front, grid on back|Photo au recto, grille au verso|Foto delante, rejilla detrás|Foto vorne, Raster hinten
+design.annual|Annuale|Yearly|Annuel|Anual|Jährlich
+design.annual.desc|Tutto l'anno in una pagina|Whole year on one page|Toute l’année sur une page|Todo el año en una página|Das ganze Jahr auf einer Seite
+mine.folder|Cartella dei tuoi template (file .json):|Your templates folder (.json files):|Dossier de vos modèles (fichiers .json) :|Carpeta de tus plantillas (archivos .json):|Ihr Vorlagenordner (.json-Dateien):
+mine.copy_path|📋 Copia percorso|📋 Copy path|📋 Copier le chemin|📋 Copiar ruta|📋 Pfad kopieren
+mine.copy_path.tip|Copia il percorso negli appunti|Copy the path to the clipboard|Copier le chemin dans le presse-papiers|Copia la ruta al portapapeles|Pfad in die Zwischenablage kopieren
+mine.path_copied|Percorso copiato|Path copied|Chemin copié|Ruta copiada|Pfad kopiert
+mine.open_folder|📂 Apri cartella|📂 Open folder|📂 Ouvrir le dossier|📂 Abrir carpeta|📂 Ordner öffnen
+mine.open_folder.tip|Apre la cartella nel file manager|Opens the folder in the file manager|Ouvre le dossier dans le gestionnaire de fichiers|Abre la carpeta en el gestor de archivos|Öffnet den Ordner im Dateimanager
+mine.import|📥 Importa JSON...|📥 Import JSON...|📥 Importer JSON...|📥 Importar JSON...|📥 JSON importieren...
+mine.import.tip|Copia un template .json nella cartella|Copy a .json template into the folder|Copie un modèle .json dans le dossier|Copia una plantilla .json a la carpeta|Kopiert eine .json-Vorlage in den Ordner
+mine.refresh|🔄 Aggiorna|🔄 Refresh|🔄 Actualiser|🔄 Actualizar|🔄 Aktualisieren
+mine.refresh.tip|Rilegge la cartella (dopo aver copiato file a mano)|Rereads the folder (after copying files by hand)|Relit le dossier (après une copie manuelle)|Vuelve a leer la carpeta (tras copiar a mano)|Ordner neu lesen (nach manuellem Kopieren)
+common.name|Nome|Name|Nom|Nombre|Name
+mine.save.tip|Salva il progetto attuale come template|Save the current project as a template|Enregistrer le projet actuel comme modèle|Guarda el proyecto actual como plantilla|Aktuelles Projekt als Vorlage speichern
+mine.skipped|{skipped} file .json non validi ignorati|{} invalid .json files ignored|{} fichiers .json non valides ignorés|{} archivos .json no válidos ignorados|{} ungültige .json-Dateien ignoriert
+mine.empty|Nessun template salvato|No saved template|Aucun modèle enregistré|No hay plantillas guardadas|Keine gespeicherte Vorlage
+mine.empty.hint|Scrivi un nome e premi Salva, oppure importa un file .json (o copialo nella cartella qui sopra e premi Aggiorna).|Type a name and press Save, or import a .json file (or copy it into the folder above and press Refresh).|Saisissez un nom puis Enregistrer, ou importez un fichier .json (ou copiez-le dans le dossier puis Actualiser).|Escribe un nombre y pulsa Guardar, o importa un .json (o cópialo en la carpeta y pulsa Actualizar).|Namen eingeben und Speichern, oder .json importieren (oder in den Ordner kopieren und Aktualisieren).
+mine.click_apply|Clic per applicare|Click to apply|Cliquer pour appliquer|Clic para aplicar|Zum Anwenden klicken
+mine.cancel_rename|Annulla rinomina|Cancel rename|Annuler le renommage|Cancelar cambio de nombre|Umbenennen abbrechen
+mine.apply|Applica|Apply|Appliquer|Aplicar|Anwenden
+mine.rename|Rinomina|Rename|Renommer|Renombrar|Umbenennen
+mine.confirm_delete|Confermi eliminazione?|Confirm deletion?|Confirmer la suppression ?|¿Confirmar eliminación?|Wirklich löschen?
+mine.keep|Non eliminare|Don’t delete|Ne pas supprimer|No eliminar|Nicht löschen
+mine.delete|Elimina|Delete|Supprimer|Eliminar|Löschen
+tpl.exported|Template esportato|Template exported|Modèle exporté|Plantilla exportada|Vorlage exportiert
+status.month_split|Mese diviso: 1-15 / 16-fine|Month split: 1-15 / 16-end|Mois divisé : 1-15 / 16-fin|Mes dividido: 1-15 / 16-fin|Monat geteilt: 1-15 / 16-Ende
+status.copied|Blocco copiato|Block copied|Bloc copié|Bloque copiado|Block kopiert
+dialog.exit.title|Vuoi uscire?|Do you want to quit?|Voulez-vous quitter ?|¿Quieres salir?|Möchten Sie beenden?
+dialog.exit.confirm|Ci sono modifiche non salvate nel progetto.|There are unsaved changes in the project.|Le projet contient des modifications non enregistrées.|Hay cambios sin guardar en el proyecto.|Das Projekt enthält ungespeicherte Änderungen.
+dialog.exit.draft|La bozza automatica resta disponibile in File > Ultima bozza.|The automatic draft stays available in File > Last draft.|Le brouillon reste disponible dans Fichier > Dernier brouillon.|El borrador sigue disponible en Archivo > Último borrador.|Der Entwurf bleibt unter Datei > Letzter Entwurf verfügbar.
+dialog.exit.save|💾 Salva ed esci|💾 Save and quit|💾 Enregistrer et quitter|💾 Guardar y salir|💾 Speichern und beenden
+dialog.exit.discard|Esci senza salvare|Quit without saving|Quitter sans enregistrer|Salir sin guardar|Ohne Speichern beenden
+status.cut|Blocco tagliato|Block cut|Bloc coupé|Bloque cortado|Block ausgeschnitten
+status.text_added|Casella di testo aggiunta: trascinala sul foglio|Text box added: drag it onto the page|Zone de texte ajoutée : glissez-la sur la page|Cuadro de texto añadido: arrástralo en la hoja|Textfeld hinzugefügt: auf das Blatt ziehen
+status.undone|Annullato|Undone|Annulé|Deshecho|Rückgängig gemacht
+status.redone|Ripetuto|Redone|Rétabli|Rehecho|Wiederholt
+status.history_error|Cronologia: {e}|History: {}|Historique : {}|Historial: {}|Verlauf: {}
+menu.edit.redo|Ripeti|Redo|Rétablir|Rehacer|Wiederholen
+menu.edit.cut|Taglia|Cut|Couper|Cortar|Ausschneiden
+status.pasted|Blocco incollato|Block pasted|Bloc collé|Bloque pegado|Block eingefügt
+text.canvas_only|I testi liberi si usano su Custom Canvas.|Free texts are used on Custom Canvas.|Les textes libres s’utilisent sur Custom Canvas.|Los textos libres se usan en Custom Canvas.|Freie Texte gibt es im Custom Canvas.
+text.enable_canvas|Attiva Custom Canvas|Enable Custom Canvas|Activer Custom Canvas|Activar Custom Canvas|Custom Canvas aktivieren
+text.add|➕ Aggiungi testo|➕ Add text|➕ Ajouter un texte|➕ Añadir texto|➕ Text hinzufügen
+text.remove|Rimuovi testo|Remove text|Retirer le texte|Quitar texto|Text entfernen
+text.select_hint|Seleziona un testo dall'elenco o sul canvas.|Select a text from the list or on the canvas.|Sélectionnez un texte dans la liste ou sur le canvas.|Selecciona un texto en la lista o en el lienzo.|Text in der Liste oder auf dem Canvas wählen.
+text.project_font|Font del progetto|Project font|Police du projet|Fuente del proyecto|Projektschrift
+text.missing_font|Non installato (ripiego)|Not installed (fallback)|Non installée (remplacement)|No instalada (sustituta)|Nicht installiert (Ersatz)
+text.bold|Grassetto|Bold|Gras|Negrita|Fett
+text.italic|Corsivo|Italic|Italique|Cursiva|Kursiv
+text.strike|Barrato|Strikethrough|Barré|Tachado|Durchgestrichen
+align.left|Sinistra|Left|Gauche|Izquierda|Links
+align.center|Centro|Center|Centre|Centro|Mitte
+align.right|Destra|Right|Droite|Derecha|Rechts
+text.preset_color|Colore preset|Preset color|Couleur du style|Color del estilo|Vorgabefarbe
+photo.opacity|Opacità foto|Photo opacity|Opacité de la photo|Opacidad de foto|Fotodeckkraft
+photo.rotation|Rotazione foto °|Photo rotation °|Rotation de la photo °|Rotación de foto °|Fotodrehung °
+photo.block_frame|Cornice blocco (mm)|Block frame (mm)|Cadre du bloc (mm)|Marco del bloque (mm)|Blockrahmen (mm)
+photo.frame_color|Colore cornice|Frame color|Couleur du cadre|Color del marco|Rahmenfarbe
+photo.select_hint|Seleziona un blocco foto per la sua cornice.|Select a photo block for its frame.|Sélectionnez un bloc photo pour son cadre.|Selecciona un bloque de foto para su marco.|Fotoblock für den Rahmen auswählen.
+clip.add.tip|Aggiungi: {name}|Add: {}|Ajouter : {}|Añadir: {}|Hinzufügen: {}
+clip.import|📂 Importa SVG/PNG…|📂 Import SVG/PNG…|📂 Importer SVG/PNG…|📂 Importar SVG/PNG…|📂 SVG/PNG importieren…
+clip.import.tip|Aggiunge una clipart da un file locale (puoi anche trascinarlo sulla finestra)|Adds clipart from a local file (you can also drop it on the window)|Ajoute un clipart depuis un fichier local (ou glissez-le sur la fenêtre)|Añade un clipart desde un archivo (o arrástralo a la ventana)|Clipart aus Datei einfügen (auch per Ziehen ins Fenster)
+clip.unreadable|Clipart non leggibile|Unreadable clipart|Clipart illisible|Clipart ilegible|Clipart nicht lesbar
+clip.hint|Clic per aggiungere; poi trascina e ridimensiona sul canvas.|Click to add; then drag and resize on the canvas.|Cliquez pour ajouter, puis déplacez et redimensionnez.|Clic para añadir; luego arrastra y redimensiona.|Zum Einfügen klicken; dann ziehen und skalieren.
+clip.selected|Selezionata: {}|Selected: {}|Sélection : {}|Seleccionado: {}|Ausgewählt: {}
+clip.rotation|Rotazione °|Rotation °|Rotation °|Rotación °|Drehung °
+block.forward|Porta avanti|Bring forward|Avancer|Traer adelante|Nach vorne
+block.back|Porta indietro|Send backward|Reculer|Enviar atrás|Nach hinten
+clip.dup|Duplica clipart|Duplicate clipart|Dupliquer le clipart|Duplicar clipart|Clipart duplizieren
+clip.del|Elimina clipart|Delete clipart|Supprimer le clipart|Eliminar clipart|Clipart löschen
+date.vertical|Verticale (1..N)|Vertical (1..N)|Vertical (1..N)|Vertical (1..N)|Vertikal (1..N)
+date.range|Intervallo giorni|Day range|Plage de jours|Intervalo de días|Tagesbereich
+kind.wall|Parete|Wall|Mural|Pared|Wand
+kind.organizer|Organizer mensile|Monthly organizer|Organiseur mensuel|Organizador mensual|Monatsplaner
+kind.spiral|A spirale|Spiral-bound|À spirale|De espiral|Spiralbindung
+kind.custom|Personalizzato|Custom|Personnalisé|Personalizado|Benutzerdefiniert
+day.monday|Lunedì|Monday|Lundi|Lunes|Montag
+tplhint.canvas_preset|preset colorato: sostituisce i blocchi del canvas|colored preset: replaces the canvas blocks|préréglage coloré : remplace les blocs|ajuste de color: sustituye los bloques|Farbvorgabe: ersetzt die Blöcke
+tplhint.01|Orizz. · 1 pag · foto+12 mesi|Landscape · 1 p · photo+12 months|Paysage · 1 p · photo+12 mois|Horiz. · 1 pág · foto+12 meses|Quer · 1 S. · Foto+12 Monate
+tplhint.02|Card · 1 pag · 12 mesi|Card · 1 p · 12 months|Carte · 1 p · 12 mois|Tarjeta · 1 pág · 12 meses|Karte · 1 S. · 12 Monate
+tplhint.03|Vert. · 12 pag · foto+griglia|Portrait · 12 p · photo+grid|Portrait · 12 p · photo+grille|Vert. · 12 pág · foto+rejilla|Hoch · 12 S. · Foto+Raster
+tplhint.04|Tavolo · 12 pag mensili|Desk · 12 monthly p|Bureau · 12 p mensuelles|Mesa · 12 pág mensuales|Tisch · 12 Monatsseiten
+tplhint.05|Tavolo · 1 pag annuale|Desk · 1 yearly p|Bureau · 1 p annuelle|Mesa · 1 pág anual|Tisch · 1 Jahresseite
+tplhint.06|1 pag · 4×3 + righe note|1 p · 4×3 + note lines|1 p · 4×3 + lignes|1 pág · 4×3 + líneas|1 S. · 4×3 + Notizzeilen
+tplhint.07|1 pag · anno grande + 12 mesi|1 p · big year + 12 months|1 p · grande année + 12 mois|1 pág · año grande + 12 meses|1 S. · großes Jahr + 12 Monate
+tplhint.08|12 pag · foto/testo per data|12 p · photo/text per date|12 p · photo/texte par date|12 pág · foto/texto por fecha|12 S. · Foto/Text je Datum
+tplhint.09|12 pag · foto alto + 2 colonne giorni|12 p · photo top + 2 day columns|12 p · photo en haut + 2 colonnes|12 pág · foto arriba + 2 columnas|12 S. · Foto oben + 2 Tagesspalten
+tplhint.10|12 pag · olandese + foto in basso|12 p · Dutch style + photo below|12 p · hollandais + photo en bas|12 pág · holandés + foto abajo|12 S. · holländisch + Foto unten
+tplhint.11|12 pag · striscia stretta 1..31|12 p · narrow strip 1..31|12 p · bande étroite 1..31|12 pág · tira estrecha 1..31|12 S. · schmaler Streifen 1..31
+tplhint.12|12 pag · 1-16/17-31 + fascia promo|12 p · 1-16/17-31 + promo band|12 p · 1-16/17-31 + bandeau|12 pág · 1-16/17-31 + banda|12 S. · 1-16/17-31 + Werbung
+tplhint.13|12 pag · griglia 7 col + mini lati|12 p · 7-col grid + side minis|12 p · grille 7 col + minis|12 pág · rejilla 7 col + minis|12 S. · 7 Spalten + Minis
+tplhint.14|12 pag · note sx + 2 colonne giorni|12 p · notes left + 2 day columns|12 p · notes à gauche + 2 colonnes|12 pág · notas izq. + 2 columnas|12 S. · Notizen links + 2 Spalten
+tplhint.15|12 pag · 3 colonne + box almanacco|12 p · 3 columns + almanac box|12 p · 3 colonnes + almanach|12 pág · 3 columnas + almanaque|12 S. · 3 Spalten + Almanach
+tplhint.16|1 pag · logo + colori ciclici|1 p · logo + cycling colors|1 p · logo + couleurs alternées|1 pág · logo + colores cíclicos|1 S. · Logo + Farbwechsel
+tplhint.17|12 pag · giorni 1..31 + note|12 p · days 1..31 + notes|12 p · jours 1..31 + notes|12 pág · días 1..31 + notas|12 S. · Tage 1..31 + Notizen
+tplhint.18|12 pag · mesi lati + box note|12 p · side months + notes box|12 p · mois latéraux + notes|12 pág · meses laterales + notas|12 S. · Seitenmonate + Notizen
+tplhint.19|12 pag · celle scrivibili + note|12 p · writable cells + notes|12 p · cases à écrire + notes|12 pág · celdas para escribir + notas|12 S. · Schreibfelder + Notizen
+tplhint.20|12 pag · mese prima, attuale, dopo|12 p · previous, current, next month|12 p · mois précédent, actuel, suivant|12 pág · mes anterior, actual, siguiente|12 S. · Vor-, aktueller, Folgemonat
+tplhint.21|1 pag · 12 mesi × 31 giorni + logo|1 p · 12 months × 31 days + logo|1 p · 12 mois × 31 jours + logo|1 pág · 12 meses × 31 días + logo|1 S. · 12 Monate × 31 Tage + Logo
+tplhint.22|1 pag · foto top + 12 mesi colorati|1 p · top photo + 12 colored months|1 p · photo + 12 mois colorés|1 pág · foto + 12 meses de color|1 S. · Foto + 12 farbige Monate
+tplhint.23|1 pag · 3 foto + 6+6 mesi lati|1 p · 3 photos + 6+6 side months|1 p · 3 photos + 6+6 mois|1 pág · 3 fotos + 6+6 meses|1 S. · 3 Fotos + 6+6 Monate
+tplhint.24|1 pag · 12 colonne × 31 giorni|1 p · 12 columns × 31 days|1 p · 12 colonnes × 31 jours|1 pág · 12 columnas × 31 días|1 S. · 12 Spalten × 31 Tage
+tplhint.25|1 pag · 4×3 badge colorati ciclici|1 p · 4×3 colored badges|1 p · 4×3 badges colorés|1 pág · 4×3 etiquetas de color|1 S. · 4×3 farbige Schilder
+tplhint.26|1 pag · 3×4 card mese scure|1 p · 3×4 dark month cards|1 p · 3×4 cartes sombres|1 pág · 3×4 tarjetas oscuras|1 S. · 3×4 dunkle Monatskarten
+tplhint.27|Blocchi liberi drag&drop · preset JSON|Free drag&drop blocks · JSON preset|Blocs libres · préréglage JSON|Bloques libres · ajuste JSON|Freie Blöcke · JSON-Vorgabe
+year.sides|Ai lati (6 sx/6 dx)|Sides (6 left/6 right)|Sur les côtés (6 g./6 d.)|A los lados (6 izq./6 der.)|Seitlich (6 li./6 re.)
+year.top|In alto|Top|En haut|Arriba|Oben
+year.bottom|In basso|Bottom|En bas|Abajo|Unten
+pos.top|Sopra|Above|Dessus|Encima|Oberhalb
+pos.bottom|Sotto|Below|Dessous|Debajo|Unterhalb
+pos.left|Sx|Left|Gauche|Izq.|Links
+pos.right|Dx|Right|Droite|Der.|Rechts
+pos.none|Nessuna|None|Aucune|Ninguna|Keine
+style.modern|Moderno|Modern|Moderne|Moderno|Modern
+style.editorial|Editoriale|Editorial|Éditorial|Editorial|Editorial
+style.warm|Caldo|Warm|Chaud|Cálido|Warm
+fx.none|Nessuno|None|Aucun|Ninguno|Keiner
+fx.outline|Bordo|Outline|Contour|Borde|Kontur
+fx.shadow|Ombra 3D|3D shadow|Ombre 3D|Sombra 3D|3D-Schatten
+fx.arc|Arco|Arc|Arc|Arco|Bogen
+toggle.to|Passato a: {}|Switched to: {}|Passé à : {}|Cambiado a: {}|Gewechselt zu: {}
+toggle.fallback|Nessun equivalente diretto: applicato «{}» (foto conservate)|No direct equivalent: applied “{}” (photos kept)|Pas d’équivalent direct : « {} » appliqué (photos conservées)|Sin equivalente directo: aplicado «{}» (fotos conservadas)|Keine direkte Entsprechung: „{}“ angewendet (Fotos bleiben)
+lang.ui|Lingua interfaccia|Interface language|Langue de l’interface|Idioma de la interfaz|Sprache der Oberfläche
+lang.save_error|Lingua non salvata: {}|Language not saved: {}|Langue non enregistrée : {}|Idioma no guardado: {}|Sprache nicht gespeichert: {}
+clip.cuore|Cuore|Heart|Cœur|Corazón|Herz
+clip.stella|Stella|Star|Étoile|Estrella|Stern
+clip.sole|Sole|Sun|Soleil|Sol|Sonne
+clip.fiore|Fiore|Flower|Fleur|Flor|Blume
+clip.palloncino|Palloncino|Balloon|Ballon|Globo|Luftballon
+clip.albero|Albero|Tree|Arbre|Árbol|Baum
+clip.neve|Fiocco di neve|Snowflake|Flocon de neige|Copo de nieve|Schneeflocke
+clip.regalo|Regalo|Gift|Cadeau|Regalo|Geschenk
+clip.luna|Luna|Moon|Lune|Luna|Mond
+clip.foglia|Foglia|Leaf|Feuille|Hoja|Blatt
+clip.nuvola|Nuvola|Cloud|Nuage|Nube|Wolke
+clip.corona|Corona|Crown|Couronne|Corona|Krone
+mine.page|pagina|page|page|página|Seite
+mine.pages|pagine|pages|pages|páginas|Seiten
+print.pdf_missing|PDF assente: {}|Missing PDF: {}|PDF absent : {}|Falta el PDF: {}|PDF fehlt: {}
+print.pdf_missing2|PDF assente: {} ({e})|Missing PDF: {} ({})|PDF absent : {} ({})|Falta el PDF: {} ({})|PDF fehlt: {} ({})
+print.pdf_not_file|PDF non è un file: {}|PDF is not a file: {}|Le PDF n’est pas un fichier : {}|El PDF no es un archivo: {}|PDF ist keine Datei: {}
+print.pdf_empty|PDF vuoto (0 byte): {}|Empty PDF (0 bytes): {}|PDF vide (0 octet) : {}|PDF vacío (0 bytes): {}|Leere PDF (0 Byte): {}
+print.no_lp|lp (CUPS) non trovato|lp (CUPS) not found|lp (CUPS) introuvable|lp (CUPS) no encontrado|lp (CUPS) nicht gefunden
+print.preview_open|Anteprima PDF aperta ({cmd}) · {}|PDF preview opened ({}) · {}|Aperçu PDF ouvert ({}) · {}|Vista previa PDF abierta ({}) · {}|PDF-Vorschau geöffnet ({}) · {}
+print.open_failed|Apertura PDF fallita: {}|Could not open PDF: {}|Ouverture du PDF impossible : {}|No se pudo abrir el PDF: {}|PDF konnte nicht geöffnet werden: {}
+mine.folder_failed|Impossibile aprire la cartella: {}|Could not open the folder: {}|Impossible d’ouvrir le dossier : {}|No se pudo abrir la carpeta: {}|Ordner konnte nicht geöffnet werden: {}
+tpl.invalid|template non valido|invalid template|modèle non valide|plantilla no válida|ungültige Vorlage
+tpl.foreign|non è un template di Calendar Studio|not a Calendar Studio template|ce n’est pas un modèle Calendar Studio|no es una plantilla de Calendar Studio|keine Calendar-Studio-Vorlage
+tpl.newer|template di versione più recente|template from a newer version|modèle d’une version plus récente|plantilla de una versión más reciente|Vorlage aus neuerer Version
+tpl.empty_name|nome vuoto|empty name|nom vide|nombre vacío|leerer Name
